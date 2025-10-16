@@ -1,0 +1,13 @@
+[project]
+name = "task-0-dynamic-profile-endpoint"
+version = "0.1.0"
+description = "A simple RESTAPI, that interacts with an external API and returns the result"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiohttp>=3.13.0",
+    "fastapi[standard]>=0.119.0",
+    "httpx>=0.28.1",
+    "pytest>=8.4.2",
+    "pytest-asyncio>=1.2.0",
+]
